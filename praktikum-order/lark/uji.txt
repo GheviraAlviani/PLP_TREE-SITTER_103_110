@@ -1,0 +1,7 @@
+price: float = 7500000
+qty: int = 2.5
+tax: float = "0.11"
+total: int = 0
+total: int = total - 10.5
+label: float = "Total: " + total
+hasil: float = order_status * 2
