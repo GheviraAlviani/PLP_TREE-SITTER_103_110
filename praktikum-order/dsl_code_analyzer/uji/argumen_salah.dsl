@@ -1,0 +1,3 @@
+CHECK CALL pajak
+    ARGUMENT 2 TYPE float
+END

@@ -1,0 +1,3 @@
+CHECK FUNCTION hitung
+    PARAMETERS COUNT dua
+END

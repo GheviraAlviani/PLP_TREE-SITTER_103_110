@@ -1,0 +1,7 @@
+CHECK FUNCTION tidak_ada
+    PARAMETERS COUNT 1
+END
+
+CHECK CALL tidak_ada
+    ARGUMENT 1 TYPE int
+END
