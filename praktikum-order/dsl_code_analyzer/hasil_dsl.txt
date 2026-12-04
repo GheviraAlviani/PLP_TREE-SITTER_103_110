@@ -1,0 +1,14 @@
+STATIC CODE ANALYSIS
+====================
+[PASS ] add_item: PARAMETERS COUNT 2  (jumlah parameter = 2)
+[PASS ] add_item: PARAMETER quantity TYPE int  (anotasi = int)
+[PASS ] apply_discount: PARAMETER percentage TYPE float  (anotasi = float)
+[PASS ] calculate_tax: PARAMETERS COUNT 1  (jumlah parameter = 1)
+[PASS ] calculate_tax: PARAMETER tax_rate TYPE float  (anotasi = float)
+[PASS ] calculate_tax: REQUIRE RETURN
+[FAIL ] CALL calculate_tax (baris 52): ARGUMENT 1 TYPE float  (argumen bertipe str)
+[PASS ] calculate_bulk_price: PARAMETER discount TYPE float  (anotasi = float)
+[FAIL ] calculate_bulk_price: CONSISTENT VARIABLE total  (bertipe int (baris 80), baris 86: diisi float)
+[FAIL ] calculate_bulk_price: RETURN TYPE float  (baris 88: operasi tidak valid (mis. str + int))
+
+Final result: 7/10 rules passed
